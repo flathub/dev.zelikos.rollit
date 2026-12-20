@@ -1,7 +1,7 @@
 {
   "id": "dev.zelikos.rollit",
   "runtime": "org.gnome.Platform",
-  "runtime-version": "50",
+  "runtime-version": "51",
   "sdk": "org.gnome.Sdk",
   "sdk-extensions": ["org.freedesktop.Sdk.Extension.rust-stable"],
   "command": "rollit",
@@ -21,9 +21,9 @@
       "sources": [
         {
           "type": "git",
-          "url": "https://github.com/zelikos/rannum.git",
-          "tag": "4.0.3",
-          "commit": "5911a0722637eb0bdbf179f31c1bdbeb5f45d686"
+          "url": "https://codeberg.org/zelikos/chance.git",
+          "tag": "4.0.4",
+          "commit": "3c4332c3917990980df986fc9e3c3e5bfd335a2a"
         },
         "generated-sources.json",
         {
